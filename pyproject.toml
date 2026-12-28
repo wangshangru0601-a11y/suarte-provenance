@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "suarte-provenance"
+version = "0.1.0"
+description = "Local-first evidence triage for historical art catalogue records"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+[project.scripts]
+suarte-provenance = "suarte_provenance.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["suarte_provenance*"]
+
+[tool.setuptools.package-data]
+suarte_provenance = ["static/*.html", "static/*.json"]
