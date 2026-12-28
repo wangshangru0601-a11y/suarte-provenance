@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "title": "Synthetic example — invented objects, parties and records",
+  "sources": [
+    {"id":"A","label":"Fictional 1910 collection inventory","family":"inventory-original"},
+    {"id":"B","label":"Fictional 1952 retrospective catalogue","family":"retrospective-original"},
+    {"id":"C","label":"Fictional 1980 catalogue of a related image","family":"another-catalogue"}
+  ],
+  "records": [
+    {"id":"inventory-17","label":"A — original collection inventory","source_id":"A","locator":"fictitious folio 8",
+     "creator":"Alexandre Exemple","title":"Study of an arm","medium":"pierre noire","support":"paper",
+     "dimensions":{"height":20.5,"width":30.2,"unit":"cm","scope":"sheet"},
+     "identifiers":[{"namespace":"Example collection inventory","value":"EX-17"}],
+     "inscriptions":[{"side":"verso","kind":"inventory","text":"EX 17"}],
+     "creation_date":{"from":1820,"to":1825},
+     "events":[{"type":"ownership","party":"Example collection","date":1910,"source_id":"A","locator":"fictitious folio 8","exclusive":true}]},
+    {"id":"retrospective-17","label":"B — twentieth-century exhibition record","source_id":"B","locator":"fictional cat. 42",
+     "creator":"Alexandre Exemple","title":"Étude de bras","medium":"black chalk","support":"paper",
+     "dimensions":{"height":205,"width":302,"unit":"mm","scope":"sheet"},
+     "identifiers":[{"namespace":"Example collection inventory","value":"EX-17"}],
+     "inscriptions":[{"side":"verso","kind":"inventory","text":"EX 17"}],
+     "creation_date":1823,
+     "events":[{"type":"exhibition","party":"Example Museum","date":"1952-06-01","source_id":"B","locator":"fictional cat. 42"}]},
+    {"id":"related-33","label":"C — different sheet, visually related subject","source_id":"C","locator":"fictional lot 33",
+     "creator":"Alexandre Exemple","title":"Study of an arm","medium":"charcoal","support":"paper",
+     "dimensions":{"height":27,"width":40,"unit":"cm","scope":"sheet"},
+     "identifiers":[{"namespace":"Example collection inventory","value":"EX-88"}],
+     "inscriptions":[],
+     "events":[{"type":"sale","party":"Example Auction","date":"1980-11-08","source_id":"C","locator":"fictional lot 33"}]}
+  ]
+}
